@@ -1,0 +1,3 @@
+haihello
+fd1 = 3
+fd2 = 1
